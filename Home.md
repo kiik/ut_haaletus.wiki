@@ -1,1 +1,3 @@
-Welcome to the ut_haaletus wiki!
+Siin on meie wiki. Paremalt, menüüs leiate etapid.
+
+Rühma liikmed: Meelik Kiik, Kelian Kaio, Harri Saar
