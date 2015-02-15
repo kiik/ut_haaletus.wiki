@@ -5,3 +5,4 @@ Võtsime projektiks "E-hääletus" https://courses.cs.ut.ee/2015/vl/spring/Main/
 See software: http://pencil.evolus.vn/Default.html
 
 Link prototüübile: https://github.com/kiik/ut_haaletus/tree/master/Wireframe
+Kaust sisaldab ka HTML faili, mida saab vaadata, kui tõmmata alla Wirefire'i kaust koos "Pages" ja "Resources". HTML failis on ka olemas kuvade linkimine. 
