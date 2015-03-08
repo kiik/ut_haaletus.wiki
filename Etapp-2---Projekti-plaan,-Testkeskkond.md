@@ -18,6 +18,7 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
 3. Etapp
   * Vaadete esmased layoutid puhtas html koodis
   * Andmebaasi seadistus, esmased mudelid
+  * Vaadete koodipoolse loogika läbi mõtlemine
 4. Etapp
   * Loome CSS'i alusdisaini kas täielikult oma CSS'i kirjutades või kasutades bootstrapi libra.
   * Vaadete esmane loogika (andmete sisestus htmli ning nende saatmine serverisse)
