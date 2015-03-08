@@ -16,18 +16,17 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
   * Testkeskkonna ülespanek
   * Raamistikuga tutvumine
 3. Etapp
-  * Vaadete esmased layoutid puhtas html koodis
-  * Andmebaasi seadistus, esmased mudelid
-  * Vaadete koodipoolse loogika läbi mõtlemine
+  * Vaadete esmased layoutid puhtas html koodis (Harri, Kelian, Meelik)
+  * Andmebaasi seadistus, esmased mudelid (Meelik)
 4. Etapp
-  * Loome CSS'i alusdisaini kas täielikult oma CSS'i kirjutades või kasutades bootstrapi libra.
-  * Vaadete esmane loogika (andmete sisestus htmli ning nende saatmine serverisse)
-  * Andmebaasi mudelite edasiarendus
+  * Loome CSS'i alusdisaini kas täielikult oma CSS'i kirjutades või kasutades bootstrapi libra. (Meelik)
+  * Vaadete esmane loogika (andmete sisestus htmli ning nende saatmine serverisse) (Harri, Kelian)
+  * Andmebaasi mudelite edasiarendus (Harri, Kelian, Meelik)
 5. Etapp
-  * CSS'i põhjalikum rakendamine vaadetele
-  * Andmebaasi mudelite viimistlemine
-  * Automaatsete testide uurimine
+  * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
+  * Andmebaasi mudelite viimistlemine (Meelik)
+  * Automaatsete testide uurimine (Harri, Kelian, Meelik)
 6. Etapp
-  * Testide implementeerimine
-  * Vaate kontrollerite viimistlemine
-  * Koodi puhastus
+  * Testide implementeerimine (Meelik - kas keegi veel oleneb kui hästi teooriast aru saate)
+  * Vaate kontrollerite viimistlemine (Harri, Kelian)
+  * Koodi puhastus (Meelik)
