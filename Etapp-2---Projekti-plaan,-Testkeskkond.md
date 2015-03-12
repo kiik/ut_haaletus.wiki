@@ -1,6 +1,6 @@
 ## Test keskkond
 
-Applikatsiooni loomiseks kasutame nodejs platvormi peal paiknevat express veebi raamistikku.
+Applikatsiooni loomiseks kasutame nodejs platvormi peal paiknevat express veebi raamistikku. Andmebaasi masina valik on postgresql ning sellega liidestub nodejs Sequelize.js teegi läbi, mis pakub kiireks arenduseks tarvis olevat Objekt-Relatsiooni kaardistust.
 
 Testkeskkonnana kasutame heroku pilve applikatsiooni majutust.
 
