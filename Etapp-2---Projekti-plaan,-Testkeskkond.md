@@ -29,11 +29,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-**VAHEM2RKUS:**
-**Hetkel on 50 - 11.2 = 38.8 punkti.**
-**Ehk igas j2rgnevas peame saame enamv2hem. 10 punkti!**
-
-
+KOKKU: 11.2 p
 
 **4. Etapp [Kokku: 15p]**
 
@@ -51,6 +47,8 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
    * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p] 
 * HTML/CSS [2p]
 * Decoupling [1p] 
+
+KOKKU: 26.2 p
 
 
 
