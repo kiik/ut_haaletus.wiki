@@ -36,6 +36,13 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 
 
 **4. Etapp [Kokku: ?p]**
+
+    * Andmete salvestamine andmebaasi [1p]
+    * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
+    * Agregeeritud andmete esitamine [1p]
+    * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
+    * Andmete surumine (st. data push) [1p]
+
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. 
     * 2p Veebilehitsejate tugi
   * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) 
