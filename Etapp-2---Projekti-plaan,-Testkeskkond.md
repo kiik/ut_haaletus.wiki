@@ -29,7 +29,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-KOKKU: 11.2 p
+**KOKKU: 11.2p**
 
 **4. Etapp [Kokku: 15p]**
  * Andmete salvestamine andmebaasi [1p]
