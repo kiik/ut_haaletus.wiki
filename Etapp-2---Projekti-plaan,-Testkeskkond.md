@@ -13,15 +13,16 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Vaadete põhilised prototüübid [1p]
   * Põhiline applikatsiooni struktuuri paikapanek ja repo seadistus [1p]
   * Projekti raamistiku valik
-2. Etapp [Kokku: 5p]
+2. Etapp [Kokku: 4p]
   * Testkeskkonna ülespanek [1p]
   * Raamistikuga tutvumine
-  * Projektiplaan [1p]
+  * HTML/CSS [2p] 
 3. Etapp [Kokku: 4.2p]
   * Vaadete esmased layoutid puhtas html koodis (Harri, Kelian, Meelik)
   * Minimaalne vajalik css (Harri, Kelian, Meelik)
   * Andmebaasi seadistus, esmased mudelid (Meelik)
     * 1.2p Andmete salvestamine andmebaasi
+  * Projektiplaan [1p] 
 4. Etapp [Kokku: 3p << etapi sisu hetkel poolik] <<< ALATES SIIT TEE KORDA
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 2p Veebilehitsejate tugi
