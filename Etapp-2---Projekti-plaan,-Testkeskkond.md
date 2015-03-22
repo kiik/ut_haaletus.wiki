@@ -47,7 +47,8 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Autentimine (Meelik) [1p]
     * Autentimise järel näidatakse lehte, millele kasutaja eelnevalt minna tahtis [1p]
   * Andmebaasi mudelite edasiarendus (Harri, Kelian, Meelik)
-5. Etapp [Eraldatus 1p]
+
+**5. Etapp [Eraldatus 1p] **
   * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
     * 2p Aknasuuruste tugi
     * 1p CSS Kehtivus
@@ -60,7 +61,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Automaatsete testide uurimine (Harri, Kelian, Meelik)
   * Staatiliste vaadete tegemine
     * 1p HTML kehtivus
-6. Etapp [Eraldatus 1p]
+**6. Etapp [Eraldatus 1p]**
   * Testide implementeerimine (Meelik - kas keegi veel oleneb kui hästi teooriast aru saate)
     * 1p Automaattestid
     * 1p Jõudlustestid
