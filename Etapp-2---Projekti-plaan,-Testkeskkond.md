@@ -25,13 +25,13 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
     * 1p Andmete salvestamine andmebaasi
 4. Etapp [Eraldatus 1p]
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
-    * 1p Veebilehitsejate tugi
+    * 2p Veebilehitsejate tugi
     * 1p CSS kehtivus
   * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) (Harri, Kelian)
     * 1p URI'de korrektne kasutamine
     * 1p HTTP käskude õige kasutamine (POST, GET, PUT, ...)
     * 2p Edasi-tagasi nuppude tugi ka javascriptiga uuendatud lehtede puhul
-    * 1p Põhifunktsionaalsus töötab javascriptita
+    * 1p Põhifunktsionaalsus töötab Ka javascriptita
     * 2p Andmebaasi andmete esitamine ja agregeeritud andmete esitamine
     * 1p HTML Kehtivus
   * Autentimine (Meelik) [1p]
@@ -57,3 +57,5 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
   * Vaate kontrollerite viimistlemine (Harri, Kelian)
   * Koodi puhastus (Meelik)
   * Päringute arvu ja mahu piiramine (Optimeerimine) [1p]
+
+(35p?)
