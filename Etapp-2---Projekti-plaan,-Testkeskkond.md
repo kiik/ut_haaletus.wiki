@@ -66,3 +66,9 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
  * Decoupling [1p] 
 
 **KOKKU: 43.2p**
+
+**7. Etapp [Kokku: 3p]**
+ * HTML/CSS [2p]
+ * Decoupling [1p] 
+
+**KOKKU: 46.2p**
