@@ -20,17 +20,18 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-**3. Etapp [Kokku: 4.2p]**
+**3. Etapp [Kokku: 5.2p]**
   * Vaadete esmased layoutid puhtas html koodis 
   * Minimaalne vajalik css
   * Andmebaasi seadistus, esmased mudelid
     * Andmete salvestamine andmebaasi [1.2p]
   * Projektiplaan [<1p] 
   * HTML/CSS [2p] 
+  * Decoupling [1p] 
 
-**VAHEM2RKUS**
-**Hetkel on 50 - 10.2 = 40 punki**
-**Ehk igas j2rgnevas peame saame 10 punkti!**
+**VAHEM2RKUS:**
+**Hetkel on 50 - 11.2 = 38.8 punkti.**
+**Ehk igas j2rgnevas peame saame enamv2hem. 10 punkti!**
 
 
 
