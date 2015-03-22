@@ -18,6 +18,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Testkeskkonna ülespanek [1p]
   * Raamistikuga tutvumine
   * HTML/CSS [2p] 
+  * Decoupling [1p] 
 
 **3. Etapp [Kokku: 4.2p]**
   * Vaadete esmased layoutid puhtas html koodis 
@@ -26,6 +27,12 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
     * 1.2p Andmete salvestamine andmebaasi
   * Projektiplaan [<1p] 
   * HTML/CSS [2p] 
+
+**VAHEM2RKUS**
+**Hetkel on 50 - 10.2 = 40 punki**
+**Ehk igas j2rgnevas peame saame 10 punkti!**
+
+
 
 4. Etapp [Kokku: 3p << etapi sisu hetkel poolik] <<< ALATES SIIT TEE KORDA
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
