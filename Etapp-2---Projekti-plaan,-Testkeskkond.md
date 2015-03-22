@@ -64,7 +64,14 @@ KOKKU: 26.2 p
 
 
 
-
+.
+.
+.
+.
+.
+.
+.
+.
 
 **5. Etapp [Eraldatus 1p] **
   * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
