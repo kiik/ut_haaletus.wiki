@@ -17,11 +17,11 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Testkeskkonna ülespanek [1p]
   * Raamistikuga tutvumine
   * Projektiplaan [1p]
-3. Etapp [Kokku: 4p]
+3. Etapp [Kokku: 4.2p]
   * Vaadete esmased layoutid puhtas html koodis (Harri, Kelian, Meelik)
   * Minimaalne vajalik css (Harri, Kelian, Meelik)
   * Andmebaasi seadistus, esmased mudelid (Meelik)
-    * 1p Andmete salvestamine andmebaasi
+    * 1.2p Andmete salvestamine andmebaasi
 4. Etapp [Kokku: 12p]
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 2p Veebilehitsejate tugi
