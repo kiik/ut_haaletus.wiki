@@ -59,7 +59,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
  * HTML/CSS [2p]
  * Decoupling [1p]
 
-**KOKKU: 29.2p**
+**KOKKU: 38.2p**
 
 **6. etapp [Kokku: 5p]**
  * AutomaatTestid [1p]
@@ -67,7 +67,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
  * HTML/CSS [2p]
  * Decoupling [1p] 
 
-**KOKKU: 33.2p**
+**KOKKU: 43.2p**
 
 <-------------------------------------------------->
 
