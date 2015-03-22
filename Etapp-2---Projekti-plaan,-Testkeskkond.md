@@ -9,17 +9,17 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
 ## Projekti Plaan
 Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 punkt HTML kehtivuse ja 1 punkt eraldatuse (kujundus, sisu, loogika) eest. 
 
-1. Etapp [Kokku: 2p]
+**1. Etapp [Kokku: 2p]**
   * Vaadete põhilised prototüübid [1p]
   * Põhiline applikatsiooni struktuuri paikapanek ja repo seadistus [1p]
   * Projekti raamistiku valik
 
-2. Etapp [Kokku: 4p]
+**2. Etapp [Kokku: 4p]**
   * Testkeskkonna ülespanek [1p]
   * Raamistikuga tutvumine
   * HTML/CSS [2p] 
 
-3. Etapp [Kokku: 4.2p]
+**3. Etapp [Kokku: 4.2p]**
   * Vaadete esmased layoutid puhtas html koodis 
   * Minimaalne vajalik css
   * Andmebaasi seadistus, esmased mudelid
