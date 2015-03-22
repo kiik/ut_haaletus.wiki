@@ -50,6 +50,19 @@ KOKKU: 11.2 p
 
 KOKKU: 26.2 p
 
+** 5. etapp [Kokku: ?p] **
+
+
+** 6. etapp [Kokku: 5p] **
+* AutomaatTestid [1p]
+* JõudlusTestid [1p]
+* HTML/CSS [2p]
+* Decoupling [1p] 
+
+
+
+
+
 
 
 
