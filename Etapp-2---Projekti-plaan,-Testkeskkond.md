@@ -22,7 +22,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Minimaalne vajalik css (Harri, Kelian, Meelik)
   * Andmebaasi seadistus, esmased mudelid (Meelik)
     * 1.2p Andmete salvestamine andmebaasi
-4. Etapp [Kokku: 12p]
+4. Etapp [Kokku: 3p << etapi sisu hetkel poolik] <<< ALATES SIIT TEE KORDA
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 2p Veebilehitsejate tugi
   * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) (Harri, Kelian)
