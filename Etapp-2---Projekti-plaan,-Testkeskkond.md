@@ -61,6 +61,8 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Automaatsete testide uurimine (Harri, Kelian, Meelik)
   * Staatiliste vaadete tegemine
     * 1p HTML kehtivus
+  * HTML/CSS [2p] 
+  * Decoupling [1p] 
 
 **6. Etapp [Eraldatus 1p]**
   * Testide implementeerimine (Meelik - kas keegi veel oleneb kui hästi teooriast aru saate)
