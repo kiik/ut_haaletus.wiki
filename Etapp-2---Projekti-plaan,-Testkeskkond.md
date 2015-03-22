@@ -7,7 +7,6 @@ Testkeskkonnana kasutame heroku pilve applikatsiooni majutust.
 Aadress: https://pacific-oasis-5068.herokuapp.com/
 
 ## Projekti Plaan
-Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 punkt HTML kehtivuse ja 1 punkt eraldatuse (kujundus, sisu, loogika) eest. 
 
 **1. Etapp [Kokku: 2p]**
   * Vaadete põhilised prototüübid [1p]
