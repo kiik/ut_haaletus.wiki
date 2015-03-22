@@ -35,7 +35,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 
 
 
-4. Etapp [Kokku: 3p << etapi sisu hetkel poolik] <<< ALATES SIIT TEE KORDA
+**4. Etapp [Kokku: ?p]**
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 2p Veebilehitsejate tugi
   * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) (Harri, Kelian)
