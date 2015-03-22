@@ -32,9 +32,8 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 KOKKU: 11.2 p
 
 **4. Etapp [Kokku: 15p]**
-
-    * Andmete salvestamine andmebaasi [1p]
-    * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
+ * Andmete salvestamine andmebaasi [1p]
+ * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
     * Agregeeritud andmete esitamine [1p]
     * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
     * Andmete surumine (st. data push) [1p]
