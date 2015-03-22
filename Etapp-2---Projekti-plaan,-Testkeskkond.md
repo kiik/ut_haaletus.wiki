@@ -6,6 +6,8 @@ Testkeskkonnana kasutame heroku pilve applikatsiooni majutust.
 
 Aadress: https://pacific-oasis-5068.herokuapp.com/
 
+18 (HTML/CSS) + 9 (l6pus kontrollitav) + 19 (ylesanded) = 46
+
 ## Projekti Plaan
 
 **1. Etapp [Kokku: 2p]**
