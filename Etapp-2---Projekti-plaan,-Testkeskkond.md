@@ -49,7 +49,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 
 **KOKKU: 26.2p**
 
-**5. etapp [Kokku: 12p]**
+**5. Etapp [Kokku: 12p]**
  * Veebilehitsejate tugi [2p]
  * Aknasuuruste tugi [2p]
  * Veebilehitseja edasi-tagasi nuppude tugi [2p]
@@ -61,38 +61,10 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 
 **KOKKU: 38.2p**
 
-**6. etapp [Kokku: 5p]**
+**6. Etapp [Kokku: 5p]**
  * AutomaatTestid [1p]
  * JõudlusTestid [1p]
  * HTML/CSS [2p]
  * Decoupling [1p] 
 
 **KOKKU: 43.2p**
-
-<-------------------------------------------------->
-
-**5. Etapp [Eraldatus 1p] **
-  * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
-    * 2p Aknasuuruste tugi
-    * 1p CSS Kehtivus
-  * Andmebaasi mudelite viimistlemine (Meelik)
-  * Vaadete loogika viimistlemine (andmete saatmine kliendi poolt serverisse)
-    * 1p Andmebaasi andmete salvestus
-    * 1p Autoriseerimine (Vaadete täielik/osaline salastamine autentimata kasutajatele)
-    * 1p Andmete surumine
-    * 1p AJAX Kasutamine
-  * Automaatsete testide uurimine (Harri, Kelian, Meelik)
-  * Staatiliste vaadete tegemine
-    * 1p HTML kehtivus
-  * HTML/CSS [2p] 
-  * Decoupling [1p] 
-
-**6. Etapp [Eraldatus 1p]**
-  * Testide implementeerimine (Meelik - kas keegi veel oleneb kui hästi teooriast aru saate)
-    * 1p Automaattestid
-    * 1p Jõudlustestid
-  * Vaate kontrollerite viimistlemine (Harri, Kelian)
-  * Koodi puhastus (Meelik)
-  * Päringute arvu ja mahu piiramine (Optimeerimine) [1p]
-
-(35p?)
