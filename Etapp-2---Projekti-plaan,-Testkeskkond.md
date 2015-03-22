@@ -34,34 +34,34 @@ KOKKU: 11.2 p
 **4. Etapp [Kokku: 15p]**
  * Andmete salvestamine andmebaasi [1p]
  * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
-    * Agregeeritud andmete esitamine [1p]
-    * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
-    * Andmete surumine (st. data push) [1p]
-    * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]
-    * AJAX kasutamine [1p]
-    * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust [1p]
-    * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) [1p]
-    * AJAX viited (bookmarks) [1p]
-    * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  [1p]
-   * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p] 
-* HTML/CSS [2p]
-* Decoupling [1p] 
+ * Agregeeritud andmete esitamine [1p]
+ * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
+ * Andmete surumine (st. data push) [1p]
+ * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]
+ * AJAX kasutamine [1p]
+ * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust [1p]
+ * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) [1p]
+ * AJAX viited (bookmarks) [1p]
+ * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  [1p]
+ * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p] 
+ * HTML/CSS [2p]
+ * Decoupling [1p] 
 
-KOKKU: 26.2 p
+**KOKKU: 26.2p**
 
 **5. etapp [Kokku: 3p]**
-* HTML/CSS [2p]
-* Decoupling [1p]
+ * HTML/CSS [2p]
+ * Decoupling [1p]
 
-KOKKU: 29.2 p
+**KOKKU: 29.2p**
 
 **6. etapp [Kokku: 5p]**
-* AutomaatTestid [1p]
-* JõudlusTestid [1p]
-* HTML/CSS [2p]
-* Decoupling [1p] 
+ * AutomaatTestid [1p]
+ * JõudlusTestid [1p]
+ * HTML/CSS [2p]
+ * Decoupling [1p] 
 
-KOKKU: 33.2 p
+**KOKKU: 33.2p**
 
 <-------------------------------------------------->
 
