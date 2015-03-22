@@ -35,7 +35,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 
 
 
-**4. Etapp [Kokku: ?p]**
+**4. Etapp [Kokku: 15p]**
 
     * Andmete salvestamine andmebaasi [1p]
     * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
@@ -46,20 +46,14 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
     * AJAX kasutamine [1p]
     * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust [1p]
     * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) [1p]
-
-  * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. 
-    * 2p Veebilehitsejate tugi
-  * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) 
-    * 1p URI'de korrektne kasutamine
-    * 1p HTTP käskude õige kasutamine (POST, GET, PUT, ...)
-    * 2p Edasi-tagasi nuppude tugi ka javascriptiga uuendatud lehtede puhul
-    * 1p Põhifunktsionaalsus töötab Ka javascriptita
-    * 2p Andmebaasi andmete esitamine ja agregeeritud andmete esitamine
-  * Autentimine  [1p]
-    * Autentimise järel näidatakse lehte, millele kasutaja eelnevalt minna tahtis [1p]
-  * Andmebaasi mudelite edasiarendus 
+    * AJAX viited (bookmarks) [1p]
+    * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  [1p]
+    Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p]
   * HTML/CSS [2p] 
   * Decoupling [1p] 
+
+
+
 
 **5. Etapp [Eraldatus 1p] **
   * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
