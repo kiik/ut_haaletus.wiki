@@ -48,8 +48,8 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
     * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) [1p]
     * AJAX viited (bookmarks) [1p]
     * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  [1p]
-    Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p]
-* HTML/CSS [2p] 
+   * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p] 
+* HTML/CSS [2p]
 * Decoupling [1p] 
 
 
