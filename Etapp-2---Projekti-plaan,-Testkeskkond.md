@@ -50,12 +50,12 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
 **KOKKU: 26.2p**
 
 **5. etapp [Kokku: 12p]**
- *Veebilehitsejate tugi [2p]
- *Aknasuuruste tugi [2p]
- *Veebilehitseja edasi-tagasi nuppude tugi [2p]
- *POST, GET, PUT, HEAD jt. käskude korrektne kasutamine [1p]
- *URI-de korrektne kasutamine [1p]
- *Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest) [1p]
+ * Veebilehitsejate tugi [2p]
+ * Aknasuuruste tugi [2p]
+ * Veebilehitseja edasi-tagasi nuppude tugi [2p]
+ * POST, GET, PUT, HEAD jt. käskude korrektne kasutamine [1p]
+ * URI-de korrektne kasutamine [1p]
+ * Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest) [1p]
  * HTML/CSS [2p]
  * Decoupling [1p]
 
