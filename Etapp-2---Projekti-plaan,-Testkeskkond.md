@@ -59,19 +59,9 @@ KOKKU: 26.2 p
 * HTML/CSS [2p]
 * Decoupling [1p] 
 
+KOKKU: 31.2 p
 
-
-
-
-
-.
-.
-.
-.
-.
-.
-.
-.
+<-------------------------------------------------->
 
 **5. Etapp [Eraldatus 1p] **
   * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
