@@ -17,24 +17,20 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Testkeskkonna ülespanek [1p]
   * Raamistikuga tutvumine
   * Projektiplaan [1p]
-3. Etapp [Eraldatus 1p]
+3. Etapp [Kokku: 4p]
   * Vaadete esmased layoutid puhtas html koodis (Harri, Kelian, Meelik)
-    * 1p XHTML Kehtivus
   * Minimaalne vajalik css (Harri, Kelian, Meelik)
-    * 1p CSS Kehtivus
   * Andmebaasi seadistus, esmased mudelid (Meelik)
     * 1p Andmete salvestamine andmebaasi
-4. Etapp [Eraldatus 1p]
+4. Etapp [Eraldatus 12p]
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 2p Veebilehitsejate tugi
-    * 1p CSS kehtivus
   * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) (Harri, Kelian)
     * 1p URI'de korrektne kasutamine
     * 1p HTTP käskude õige kasutamine (POST, GET, PUT, ...)
     * 2p Edasi-tagasi nuppude tugi ka javascriptiga uuendatud lehtede puhul
     * 1p Põhifunktsionaalsus töötab Ka javascriptita
     * 2p Andmebaasi andmete esitamine ja agregeeritud andmete esitamine
-    * 1p HTML Kehtivus
   * Autentimine (Meelik) [1p]
     * Autentimise järel näidatakse lehte, millele kasutaja eelnevalt minna tahtis [1p]
   * Andmebaasi mudelite edasiarendus (Harri, Kelian, Meelik)
