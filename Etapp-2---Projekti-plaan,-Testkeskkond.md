@@ -17,23 +17,30 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
   * Raamistikuga tutvumine
   * Projektiplaan [1p]
 3. Etapp [Eraldatus 1p]
-  * Vaadete esmased layoutid puhtas html koodis (Harri, Kelian, Meelik) [1p XHTML Kehtivus]
-  * Minimaalne vajalik css (Meelik) [1p CSS Kehtivus]
-  * Andmebaasi seadistus, esmased mudelid (Meelik) [1p Andmete salvestamine andmebaasi]
+  * Vaadete esmased layoutid puhtas html koodis (Harri, Kelian, Meelik)
+    * 1p XHTML Kehtivus
+  * Minimaalne vajalik css (Harri, Kelian, Meelik)
+    * 1p CSS Kehtivus
+  * Andmebaasi seadistus, esmased mudelid (Meelik)
+    * 1p Andmete salvestamine andmebaasi
 4. Etapp [Eraldatus 1p]
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 1p Veebilehitsejate tugi
+    * 1p CSS kehtivus
   * Vaadete esmane loogika (andmete sisestus htmli ja nende kuvamine) (Harri, Kelian)
     * 1p URI'de korrektne kasutamine
     * 1p HTTP käskude õige kasutamine (POST, GET, PUT, ...)
     * 2p Edasi-tagasi nuppude tugi ka javascriptiga uuendatud lehtede puhul
     * 1p Põhifunktsionaalsus töötab javascriptita
     * 2p Andmebaasi andmete esitamine ja agregeeritud andmete esitamine
+    * 1p HTML Kehtivus
   * Autentimine (Meelik) [1p]
     * Autentimise järel näidatakse lehte, millele kasutaja eelnevalt minna tahtis [1p]
   * Andmebaasi mudelite edasiarendus (Harri, Kelian, Meelik)
 5. Etapp [Eraldatus 1p]
-  * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian) [2p Aknasuuruste tugi, 1p CSS Kehtivus]
+  * CSS'i põhjalikum rakendamine vaadetele (Harri, Kelian)
+    * 2p Aknasuuruste tugi
+    * 1p CSS Kehtivus
   * Andmebaasi mudelite viimistlemine (Meelik)
   * Vaadete loogika viimistlemine (andmete saatmine kliendi poolt serverisse)
     * 1p Andmebaasi andmete salvestus
@@ -41,7 +48,8 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
     * 1p Andmete surumine
     * 1p AJAX Kasutamine
   * Automaatsete testide uurimine (Harri, Kelian, Meelik)
-  * Staatiliste vaadete tegemine [1p html kehtivus]
+  * Staatiliste vaadete tegemine
+    * 1p HTML kehtivus
 6. Etapp [Eraldatus 1p]
   * Testide implementeerimine (Meelik - kas keegi veel oleneb kui hästi teooriast aru saate)
     * 1p Automaattestid
