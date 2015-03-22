@@ -23,6 +23,7 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
   * Andmebaasi seadistus, esmased mudelid (Meelik)
     * 1.2p Andmete salvestamine andmebaasi
   * Projektiplaan [1p] 
+  * HTML/CSS [2p] 
 4. Etapp [Kokku: 3p << etapi sisu hetkel poolik] <<< ALATES SIIT TEE KORDA
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. (Meelik)
     * 2p Veebilehitsejate tugi
