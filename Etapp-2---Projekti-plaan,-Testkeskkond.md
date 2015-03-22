@@ -42,7 +42,7 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
     * 1p AJAX Kasutamine
   * Automaatsete testide uurimine (Harri, Kelian, Meelik)
   * Staatiliste vaadete tegemine [1p html kehtivus]
-6. Etapp
+6. Etapp [Eraldatus 1p]
   * Testide implementeerimine (Meelik - kas keegi veel oleneb kui hästi teooriast aru saate)
     * 1p Automaattestid
     * 1p Jõudlustestid
