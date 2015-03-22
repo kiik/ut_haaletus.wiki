@@ -42,6 +42,10 @@ Alates teisest etapist on arvestatud iga etapi sisse 1 punkt CSS kehtivuse, 1 pu
     * Agregeeritud andmete esitamine [1p]
     * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
     * Andmete surumine (st. data push) [1p]
+    * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]
+    * AJAX kasutamine [1p]
+    * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust [1p]
+    * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) [1p]
 
   * Loome CSS'i alusdisaini kasutades bootstrap 3'e teeki. 
     * 2p Veebilehitsejate tugi
