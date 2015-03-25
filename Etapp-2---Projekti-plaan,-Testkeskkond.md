@@ -8,7 +8,16 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
 
 ## Projekti Plaan
 
-###test
+### Milliseid tehnoloogiaid ja kodeerimiskeeli kasutame:
+???
+
+### Meeskonna ja rolli kirjeldus:
+???
+
+### Githubi tööülesannete halduslahendused:
+Issues
+
+### Punktid:
 
 **1. Etapp [Kokku: 2p]**
   * Vaadete põhilised prototüübid [1p]
