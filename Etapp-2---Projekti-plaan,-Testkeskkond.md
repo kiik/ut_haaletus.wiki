@@ -12,7 +12,9 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
 ???
 
 ### Meeskonna ja rolli kirjeldus:
-???
+Meelik Kiik pühendub rohkem keskkonna seadistusele nagu erinevad tehnoloogiad, serveri ülesse seadmine, hosting, erinevate võtete omavaheline suhtlus, koodi struktuur jne. Kelian Kaio ja Harri Saar tegelevad rohkem funktsionaalusega, front-end, interaktiivsus veebilehel jms. Muidugi kõik meeskonna liikmed osalevad aktiivselt üksteise abistamises ning rollid pole nii rangelt määratud. Konkreetset projektijuhti pole määratud, otsustame ühiselt, et mis on vaja teha ning määrame tähtajad ning vastavalt teeme taskid ära. 
+
+Kuna kõik on küllaltki kiire graafikuga inimesed, siis ühtset kindlat päeva, kus alati töötame, pole määratud. Küll aga aktiive ja produktiivne suhtlus käib Skype vahendusel, kus hoiame üksteist kursis, et mis toimub.  
 
 ### Githubi tööülesannete halduslahendused:
 Issues
