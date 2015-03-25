@@ -6,30 +6,25 @@ Testkeskkonnana kasutame heroku pilve applikatsiooni majutust.
 
 Aadress: https://pacific-oasis-5068.herokuapp.com/
 
-18 (HTML/CSS) + 9 (l6pus kontrollitav) + 19 (ylesanded) = 46
-
 ## Projekti Plaan
 
 **1. Etapp [Kokku: 2p]**
   * Vaadete põhilised prototüübid [1p]
   * Põhiline applikatsiooni struktuuri paikapanek ja repo seadistus [1p]
-  * Projekti raamistiku valik
 
 **2. Etapp [Kokku: 4p]**
   * Testkeskkonna ülespanek [1p]
-  * Raamistikuga tutvumine
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-**3. Etapp [Kokku: 5.2p]**
-  * Andmete salvestamine andmebaasi [1.2p]
-  * Projektiplaan [<1p] 
+**3. Etapp [Kokku: 4/2 = 2p (hilinemine tähtajaga) ]**
+  * Projektiplaan [1p] 
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-**KOKKU: 11.2p**
+**KOKKU: 8p**
 
-**4. Etapp [Kokku: 15p]**
+**4. Etapp [Kokku: 16p]**
  * Andmete salvestamine andmebaasi [1p]
  * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
  * Agregeeritud andmete esitamine [1p]
@@ -44,10 +39,11 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
  * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p] 
  * HTML/CSS [2p]
  * Decoupling [1p] 
+ * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 26.2p**
+**KOKKU: 24p**
 
-**5. Etapp [Kokku: 12p]**
+**5. Etapp [Kokku: 13p]**
  * Veebilehitsejate tugi [2p]
  * Aknasuuruste tugi [2p]
  * Veebilehitseja edasi-tagasi nuppude tugi [2p]
@@ -56,19 +52,22 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
  * Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest) [1p]
  * HTML/CSS [2p]
  * Decoupling [1p]
+ * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 38.2p**
+**KOKKU: 37p**
 
-**6. Etapp [Kokku: 5p]**
+**6. Etapp [Kokku: 6p]**
  * AutomaatTestid [1p]
  * JõudlusTestid [1p]
  * HTML/CSS [2p]
  * Decoupling [1p] 
+ * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 43.2p**
+**KOKKU: 42p**
 
-**7. Etapp [Kokku: 3p]**
+**7. Etapp [Kokku: 4p]**
  * HTML/CSS [2p]
  * Decoupling [1p] 
+ * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 46.2p**
+**KOKKU: 46p**
