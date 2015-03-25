@@ -8,6 +8,8 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
 
 ## Projekti Plaan
 
+#test
+
 **1. Etapp [Kokku: 2p]**
   * Vaadete põhilised prototüübid [1p]
   * Põhiline applikatsiooni struktuuri paikapanek ja repo seadistus [1p]
