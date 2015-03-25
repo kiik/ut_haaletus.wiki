@@ -1,7 +1,5 @@
 ## Test keskkond
 
-Applikatsiooni loomiseks kasutame nodejs platvormi peal paiknevat express veebi raamistikku. Andmebaasi masina valik on postgresql ning sellega liidestub nodejs Sequelize.js teegi läbi, mis pakub kiireks arenduseks tarvis olevat Objekt-Relatsiooni kaardistust.
-
 Testkeskkonnana kasutame heroku pilve applikatsiooni majutust.
 
 Aadress: https://pacific-oasis-5068.herokuapp.com/
@@ -9,7 +7,7 @@ Aadress: https://pacific-oasis-5068.herokuapp.com/
 ## Projekti Plaan
 
 ### Milliseid tehnoloogiaid ja kodeerimiskeeli kasutame:
-???
+Applikatsiooni loomiseks kasutame nodejs platvormi peal paiknevat express veebi raamistikku. Andmebaasi masina valik on postgresql ning sellega liidestub nodejs Sequelize.js teegi läbi, mis pakub kiireks arenduseks tarvis olevat Objekt-Relatsiooni kaardistust.
 
 ### Meeskonna ja rolli kirjeldus:
 Meelik Kiik pühendub rohkem keskkonna seadistusele nagu erinevad tehnoloogiad, serveri ülesse seadmine, hosting, erinevate võtete omavaheline suhtlus, koodi struktuur jne. Kelian Kaio ja Harri Saar tegelevad rohkem funktsionaalusega, front-end, interaktiivsus veebilehel jms. Muidugi kõik meeskonna liikmed osalevad aktiivselt üksteise abistamises ning rollid pole nii rangelt määratud. Konkreetset projektijuhti pole määratud, otsustame ühiselt, et mis on vaja teha ning määrame tähtajad ning vastavalt teeme taskid ära. 
