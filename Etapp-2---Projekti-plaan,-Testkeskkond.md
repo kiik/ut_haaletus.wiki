@@ -28,12 +28,12 @@ Issues
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-**3. Etapp [Kokku: 4/2 = 2p (hilinemine tähtajaga) ]**
+**3. Etapp [Kokku: 3.8/2 = 1.9p (hilinemine tähtajaga) ]**
   * Projektiplaan [1p] 
   * HTML/CSS [2p] 
   * Decoupling [1p] 
 
-**KOKKU: 8p**
+**KOKKU: 7.9p**
 
 **4. Etapp [Kokku: 16p]**
  * Andmete salvestamine andmebaasi [1p]
@@ -52,7 +52,7 @@ Issues
  * Decoupling [1p] 
  * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 24p**
+**KOKKU: 23.9p**
 
 **5. Etapp [Kokku: 13p]**
  * Veebilehitsejate tugi [2p]
@@ -65,7 +65,7 @@ Issues
  * Decoupling [1p]
  * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 37p**
+**KOKKU: 36.9p**
 
 **6. Etapp [Kokku: 6p]**
  * AutomaatTestid [1p]
@@ -74,7 +74,7 @@ Issues
  * Decoupling [1p] 
  * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 43p**
+**KOKKU: 42.9p**
 
 **7. Etapp [Kokku: 4p]** 
  * HTML/CSS [2p]
@@ -82,4 +82,4 @@ Issues
  * Funktsionaalsusest 20% [1p]
  * Kohendused, hilinemised
 
-**KOKKU: 47p**
+**KOKKU: 46.9p**
