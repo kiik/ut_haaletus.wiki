@@ -74,11 +74,11 @@ Issues
  * Decoupling [1p] 
  * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 42p**
+**KOKKU: 43p**
 
 **7. Etapp [Kokku: 4p]**
  * HTML/CSS [2p]
  * Decoupling [1p] 
  * Funktsionaalsusest 20% [1p]
 
-**KOKKU: 46p**
+**KOKKU: 47p**
