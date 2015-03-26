@@ -76,9 +76,10 @@ Issues
 
 **KOKKU: 43p**
 
-**7. Etapp [Kokku: 4p]**
+**7. Etapp [Kokku: 4p]** 
  * HTML/CSS [2p]
  * Decoupling [1p] 
  * Funktsionaalsusest 20% [1p]
+ * Kohendused, hilinemised
 
 **KOKKU: 47p**
