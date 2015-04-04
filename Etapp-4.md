@@ -37,4 +37,4 @@
   * ...
 
 
-**Projekt siiamaani: 23.9p**
+**Projekt siiamaani:** 23.9p
