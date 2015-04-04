@@ -1,6 +1,5 @@
 
 **4. Etapp [Kokku: 16p]**
-
  * Andmete salvestamine andmebaasi [1p]
   * 1) registreerib kasutajaks 2) lisab ennast kandidaadiks 3) annab h22le
  * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
