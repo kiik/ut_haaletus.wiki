@@ -6,10 +6,8 @@
   * 1) tulemuste estiamine statistika lehel. Hmm. kui 6igesti m2letan, siis v6is seda teha kommentaaris, kui kasutame mingit muud tehnoloogiat?
  * Agregeeritud andmete esitamine [1p]
   * 1) sama, nagu eelmise punkti kohta. Muidu saaks kasutada tulemuste lehel, aga kuna kasutame ORM, siis saame p2ringu kommentaari panna?
-
  * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
   * 1) Selle tegin kandidaadi lehel, et klikib rea peale, siis avab uue akna, koos infoga. Samuti see tekib, kui vajuta h22letamise nupu peale jne. Yhes6naga p2ris paljudes kohtades.
-
  * Andmete surumine (st. data push) [1p]
  * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]
  * AJAX kasutamine [1p]
