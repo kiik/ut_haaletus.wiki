@@ -2,7 +2,9 @@
 **4. Etapp [Kokku: 16p]**
  * **Andmete salvestamine andmebaasi [1p]**
   * registreerib kasutajaks 
-  * lisab ennast kandidaadiks 3) annab h22le
+  * lisab ennast kandidaadiks
+  * annab h22le
+  * selleks peame ennast ORMi kasutusega kurssi viima
  * **Andmebaasi andmete esitamine (sh. JOIN lause) [1p]**
   * tulemuste estiamine statistika lehel. Hmm. kui 6igesti m2letan, siis v6is seda teha kommentaaris, kui kasutame mingit muud tehnoloogiat?
  * **Agregeeritud andmete esitamine [1p]**
