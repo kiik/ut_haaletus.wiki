@@ -36,4 +36,5 @@
  * **Funktsionaalsusest 20% [1p]**
   * ...
 
-**KOKKU: 23.9p**
+**Etapp: 16p**
+**Projekt kokku: 23.9p**
