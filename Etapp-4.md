@@ -1,7 +1,7 @@
 
 **4. Etapp [Kokku: 16p]**
  * Andmete salvestamine andmebaasi [1p]
- ** kust teeme?
+  *
  * Andmebaasi andmete esitamine (sh. JOIN lause) [1p]
  * Agregeeritud andmete esitamine [1p]
  * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]
