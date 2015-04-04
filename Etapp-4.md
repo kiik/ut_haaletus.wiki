@@ -13,7 +13,7 @@
   * "kandidaadi" lehel rea valides
   * h22le andmise nupu peale vajutades
  * **Andmete surumine (st. data push) [1p]**
-  * kus me seda kasutame?
+  * kus me seda kasutame? mis see endast t2psemalt kujutab?
  * **Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]**
   * Meelik tegeleb sellega.
  * **AJAX kasutamine [1p]**
