@@ -24,7 +24,7 @@
  * **Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) [1p]**
   * peame hindama optimaalsust mingi optimeerimist88riistaga.
  * **AJAX viited (bookmarks) [1p]**
-  * peab uurima, mis see teeb nyyd.
+  * Mis see endast t2psemalt kujutab?
  * **Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)  [1p]**
   * see peaks vast toimima saama, kui autentimine toimib?
  * **Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) [1p]** 
