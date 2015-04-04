@@ -36,5 +36,5 @@
  * **Funktsionaalsusest 20% [1p]**
   * ...
 
- **Etapp: 16p**
- **Projekt kokku: 23.9p**
+
+**Projekt siiamaani: 23.9p**
