@@ -3,7 +3,7 @@
  * **Andmete salvestamine andmebaasi [1p]**
   * Fb login kasutajaks registreermine, Meelik tegeleb!
  * **Andmebaasi andmete esitamine (sh. JOIN lause) [1p]**
-  * Kandidaadi leht, Kelian tegeleb!
+  * Kandidaatide leht, Kelian tegeleb!
  * **Agregeeritud andmete esitamine [1p]**
   * Tulemuste leht, Harri tegeleb!
  * **Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele [1p]**
