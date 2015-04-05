@@ -1,17 +1,17 @@
 
 **4. Etapp [Kokku: 16p]**
  * **Andmete salvestamine andmebaasi [1p]**
-  * Meelik tegeleb fb login!
+  * Fb login kasutajaks registreermine, Meelik tegeleb!
  * **Andmebaasi andmete esitamine (sh. JOIN lause) [1p]**
   * Kandidaadi leht, Kelian tegeleb!
  * **Agregeeritud andmete esitamine [1p]**
-  * plpl
+  * Tulemuste leht, Harri tegeleb!
  * **Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele [1p]**
-  * P2ris paljudes kohtades: kandidaadi leht rea peale klikkides, fb login jms. done!
+  * DONE! (fb login, kandidaadi leht rida, tulemuste leht jms..)
  * **Andmete surumine (st. data push) [1p]**
-  * kus me seda kasutame? mis see endast t2psemalt kujutab?
+  * Tulemuste leht live andmed, Harri tegeleb!
  * **Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]**
-  * Meelik tegeleb sellega.
+  * Fb login, Meelik tegeleb!
  * **AJAX kasutamine [1p]**
   * kas andmete surumine selle alla ei l2inud?
   * andmebaasist info kysimine selle alla?
