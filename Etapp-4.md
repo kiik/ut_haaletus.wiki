@@ -1,17 +1,13 @@
 
 **4. Etapp [Kokku: 16p]**
  * **Andmete salvestamine andmebaasi [1p]**
-  * registreerib kasutajaks 
-  * lisab ennast kandidaadiks
-  * annab h22le
-  * selleks peame ennast ORMi kasutusega kurssi viima
+  * Meelik tegeleb fb login!
  * **Andmebaasi andmete esitamine (sh. JOIN lause) [1p]**
-  * tulemuste estiamine statistika lehel. Hmm. kui 6igesti m2letan, siis v6is seda teha kommentaaris, kui kasutame mingit muud tehnoloogiat?
+  * Kandidaadi leht, Kelian tegeleb!
  * **Agregeeritud andmete esitamine [1p]**
-  * sama, nagu eelmise punkti kohta. Muidu saaks kasutada tulemuste lehel, aga kuna kasutame ORM, siis saame p2ringu kommentaari panna?
- * **Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) [1p]**
-  * "kandidaadi" lehel rea valides
-  * h22le andmise nupu peale vajutades
+  * plpl
+ * **Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele [1p]**
+  * P2ris paljudes kohtades: kandidaadi leht rea peale klikkides, fb login jms. done!
  * **Andmete surumine (st. data push) [1p]**
   * kus me seda kasutame? mis see endast t2psemalt kujutab?
  * **Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) [1p]**
